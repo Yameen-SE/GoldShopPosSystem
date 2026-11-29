@@ -7,11 +7,11 @@ public class Category {
 
         Node next;
     
- public Category(int CategoryID, String CategoryName) {
-
-        this.CategoryID = CategoryID;
-        this.CategoryName = CategoryName;
-    }
+   Node(int id, String name) {
+            CategoryID = id;
+            CategoryName = name;
+            next = null;
+        }
     
  public void displayCategory() {
 
