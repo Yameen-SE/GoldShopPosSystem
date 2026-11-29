@@ -1,13 +1,17 @@
 public class Item {
 
-    int ItemID;
-    String ItemName;
-    int CategoryID;
-    String GoldPurity;
-    double Weight;
-    double Price;
+    static class Node {
 
-    public Item(int ItemID, String ItemName, int CategoryID, String GoldPurity, double Weight, double Price) {
+        int ItemID;
+        String ItemName;
+        int CategoryID;
+        String GoldPurity;
+        double Weight;
+        double Price;
+
+        Node next;
+
+        public Item(int ItemID, String ItemName, int CategoryID, String GoldPurity, double Weight, double Price) {
 
         this.ItemID = ItemID;
         this.ItemName = ItemName;
