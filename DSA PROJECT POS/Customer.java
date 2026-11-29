@@ -1,9 +1,13 @@
 public class Customer {
 
-    int CustomerID;
-    String CustomerName;
-    String Phone;
-    String Address;
+    static class Node {
+
+        int CustomerID;
+        String CustomerName;
+        String Phone;
+        String Address;
+
+        Node next;
 
     public Customer(int CustomerID, String CustomerName, String Phone, String Address) {
 
