@@ -1,7 +1,11 @@
 public class Category {
 
-    int CategoryID;
-    String CategoryName;
+    static class Node {
+
+        int CategoryID;
+        String CategoryName;
+
+        Node next;
     
  public Category(int CategoryID, String CategoryName) {
 
