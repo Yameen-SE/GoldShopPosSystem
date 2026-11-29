@@ -13,9 +13,11 @@ public class Category {
             next = null;
         }
     
- public void displayCategory() {
-
-        System.out.println("Category ID: " + CategoryID);
-        System.out.println("Category Name: " + CategoryName);
+  public void displayCategory() {
+            System.out.println("Category ID: " + CategoryID);
+            System.out.println("Category Name: " + CategoryName);
+        }
     }
+
+    static Node head = null;
 }
