@@ -8,11 +8,12 @@ public class Inventory {
 
         Node next;
         
-     public Inventory(int InventoryID, int ItemID, int StockLeft) {
-        this.InventoryID = InventoryID;
-        this.ItemID = ItemID;
-        this.StockLeft = StockLeft;
-    } 
+      Node(int id, int itemID, int stock) {
+            InventoryID = id;
+            ItemID = itemID;
+            StockLeft = stock;
+            next = null;
+        }
 
      public void displayInventory() {
         System.out.println("Inventory ID: " + InventoryID);
