@@ -15,10 +15,13 @@ public class Inventory {
             next = null;
         }
 
-     public void displayInventory() {
-        System.out.println("Inventory ID: " + InventoryID);
-        System.out.println("Item ID: " + ItemID);
-        System.out.println("Stock Left: " + StockLeft);
+     
+        public void displayInventory() {
+            System.out.println("Inventory ID: " + InventoryID);
+            System.out.println("Item ID: " + ItemID);
+            System.out.println("Stock Left: " + StockLeft);
+        }
     }
-    
+
+    static Node head = null;
 }
