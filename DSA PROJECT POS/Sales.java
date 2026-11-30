@@ -43,7 +43,12 @@ public class Sales {
             System.out.println("Weight: " + Weight + " grams");
             System.out.println("Gold Purity: " + GoldPurity);
             System.out.println("Gold Rate Used: " + GoldRateUsed);
-            System.out.println("Making Charges: " + MakingCharges);
+            System.out.println("Making Charges: " + MakingCharges);            
             System.out.println("Total Amount: " + TotalAmount);
             System.out.println("Payment Status: " + PaymentStatus);
         }
+    }
+    
+    static Node head = null;
+}
+    
