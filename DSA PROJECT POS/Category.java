@@ -7,11 +7,12 @@ public class Category {
 
         Node next;
     
-   Node(int id, String name) {
+        Node(int id, String name) {
             CategoryID = id;
             CategoryName = name;
             next = null;
         }
+
     
   public void displayCategory() {
             System.out.println("Category ID: " + CategoryID);
