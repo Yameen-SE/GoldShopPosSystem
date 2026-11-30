@@ -1,9 +1,13 @@
 public class Inventory {
 
-    int InventoryID;
-    int ItemID;
-    int StockLeft;
+    static class Node {
 
+        int InventoryID;
+        int ItemID;
+        int StockLeft;
+
+        Node next;
+        
      public Inventory(int InventoryID, int ItemID, int StockLeft) {
         this.InventoryID = InventoryID;
         this.ItemID = ItemID;
