@@ -32,3 +32,18 @@ public class Sales {
 
             next = null;
         }
+        
+        public void displaySale() {
+
+            System.out.println("Sale ID: " + SaleID);
+            System.out.println("Customer ID: " + CustomerID);
+            System.out.println("Item ID: " + ItemID);
+            System.out.println("Sale Date: " + SaleDate);
+            System.out.println("Quantity: " + Quantity);
+            System.out.println("Weight: " + Weight + " grams");
+            System.out.println("Gold Purity: " + GoldPurity);
+            System.out.println("Gold Rate Used: " + GoldRateUsed);
+            System.out.println("Making Charges: " + MakingCharges);
+            System.out.println("Total Amount: " + TotalAmount);
+            System.out.println("Payment Status: " + PaymentStatus);
+        }
