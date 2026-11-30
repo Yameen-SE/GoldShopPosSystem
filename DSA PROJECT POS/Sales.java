@@ -16,20 +16,19 @@ public class Sales {
 
         Node next;
 
-          public Sales(int SaleID, int CustomerID, int ItemID, String SaleDate,
-                 int Quantity, double Weight, String GoldPurity,
-                double GoldRateUsed, double TotalAmount, String PaymentStatus) {
+        Node(int saleID, int customerID, int itemID,String saleDate, int quantity, double weight,String goldPurity, double goldRateUsed,double makingCharges, double totalAmount,String paymentStatus) {
 
-        this.SaleID = SaleID;
-        this.CustomerID = CustomerID;
-        this.ItemID = ItemID;
-        this.SaleDate = SaleDate;
-        this.Quantity = Quantity;
-        this.Weight = Weight;
-        this.GoldPurity = GoldPurity;
-        this.GoldRateUsed = GoldRateUsed;
-        this.TotalAmount = TotalAmount;
-        this.PaymentStatus = PaymentStatus;
-    }
-    
-}
+            SaleID = saleID;
+            CustomerID = customerID;
+            ItemID = itemID;
+            SaleDate = saleDate;
+            Quantity = quantity;
+            Weight = weight;
+            GoldPurity = goldPurity;
+            GoldRateUsed = goldRateUsed;
+            MakingCharges = makingCharges;
+            TotalAmount = totalAmount;
+            PaymentStatus = paymentStatus;
+
+            next = null;
+        }
