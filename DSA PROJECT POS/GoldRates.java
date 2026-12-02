@@ -1,10 +1,13 @@
 public class GoldRates {
-  
+
+  static class Node {
+    
         int RateID;
         String RateDate;
         double Rate24K;
         double Rate21K;
         double Rate18K;
 
-
+    Node next;
+    
 }
