@@ -10,9 +10,8 @@ public class Purchases {
         double Cost;
 
         Node next;
-    }
-}
- Node(int purchaseID, int itemID, String purchaseDate,String supplierName, int quantity, double cost) {
+
+         Node(int purchaseID, int itemID, String purchaseDate,String supplierName, int quantity, double cost) {
 
             PurchaseID = purchaseID;
             ItemID = itemID;
@@ -23,3 +22,7 @@ public class Purchases {
 
             next = null;
         }
+
+    }
+}
+ 
