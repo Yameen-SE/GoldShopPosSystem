@@ -11,7 +11,7 @@ public class Purchases {
 
         Node next;
 
-         Node(int purchaseID, int itemID, String purchaseDate,String supplierName, int quantity, double cost) {
+        Node(int purchaseID, int itemID, String purchaseDate,String supplierName, int quantity, double cost) {
 
             PurchaseID = purchaseID;
             ItemID = itemID;
@@ -22,6 +22,7 @@ public class Purchases {
 
             next = null;
         }
+
         public void displayPurchase() {
 
             System.out.println("Purchase ID: " + PurchaseID);
@@ -31,7 +32,7 @@ public class Purchases {
             System.out.println("Quantity: " + Quantity);
             System.out.println("Cost: " + Cost);
         }
-
     }
+
+    static Node head = null;
 }
- 
