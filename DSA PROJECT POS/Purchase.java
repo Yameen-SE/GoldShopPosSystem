@@ -12,3 +12,14 @@ public class Purchases {
         Node next;
     }
 }
+ Node(int purchaseID, int itemID, String purchaseDate,String supplierName, int quantity, double cost) {
+
+            PurchaseID = purchaseID;
+            ItemID = itemID;
+            PurchaseDate = purchaseDate;
+            SupplierName = supplierName;
+            Quantity = quantity;
+            Cost = cost;
+
+            next = null;
+        }
