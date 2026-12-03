@@ -22,6 +22,15 @@ public class Purchases {
 
             next = null;
         }
+        public void displayPurchase() {
+
+            System.out.println("Purchase ID: " + PurchaseID);
+            System.out.println("Item ID: " + ItemID);
+            System.out.println("Purchase Date: " + PurchaseDate);
+            System.out.println("Supplier Name: " + SupplierName);
+            System.out.println("Quantity: " + Quantity);
+            System.out.println("Cost: " + Cost);
+        }
 
     }
 }
