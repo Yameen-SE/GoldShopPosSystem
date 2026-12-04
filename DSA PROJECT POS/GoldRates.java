@@ -8,6 +8,6 @@ public class GoldRates {
         double Rate21K;
         double Rate18K;
 
-    Node next;
+        Node next;
     
 }
