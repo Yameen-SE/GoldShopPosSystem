@@ -9,5 +9,7 @@ public class GoldRates {
         double Rate18K;
 
         Node next;
+
+        Node(int rateID, String rateDate,
     
 }
