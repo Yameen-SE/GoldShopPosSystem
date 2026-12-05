@@ -10,6 +10,12 @@ public class Receipts {
         Node next;
 
         Node(int receiptID, int saleID,String receiptDate, double amountPaid,String paymentMethod) {
+            ReceiptID = receiptID;
+            SaleID = saleID;
+            ReceiptDate = receiptDate;
+            AmountPaid = amountPaid;
+            PaymentMethod = paymentMethod;
+
         }
 
   }
