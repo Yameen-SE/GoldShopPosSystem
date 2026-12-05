@@ -6,6 +6,8 @@ public class Receipts {
         String ReceiptDate;
         double AmountPaid;
         String PaymentMethod;
+
+        Node next;
   }
   
 }
