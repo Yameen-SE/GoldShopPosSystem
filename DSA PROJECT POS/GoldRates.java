@@ -16,5 +16,6 @@ public class GoldRates {
             Rate24K = rate24K;
             Rate21K = rate21K;
             Rate18K = rate18K;
+            next = null;
         }
 }
