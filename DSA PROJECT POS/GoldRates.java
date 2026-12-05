@@ -12,5 +12,6 @@ public class GoldRates {
 
         Node(int rateID, String rateDate,double rate24K, double rate21K,double rate18K){
             RateID = rateID;
-    
+            RateDate = rateDate;
+            Rate24K = rate24K;
 }
