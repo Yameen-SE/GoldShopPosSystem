@@ -8,6 +8,10 @@ public class Receipts {
         String PaymentMethod;
 
         Node next;
+
+        Node(int receiptID, int saleID,String receiptDate, double amountPaid,String paymentMethod) {
+        }
+
   }
   
 }
