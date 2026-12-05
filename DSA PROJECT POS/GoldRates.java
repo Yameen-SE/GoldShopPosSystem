@@ -14,4 +14,7 @@ public class GoldRates {
             RateID = rateID;
             RateDate = rateDate;
             Rate24K = rate24K;
+            Rate21K = rate21K;
+            Rate18K = rate18K;
+        }
 }
