@@ -18,4 +18,6 @@ public class GoldRates {
             Rate18K = rate18K;
             next = null;
         }
+        public void displayGoldRate(){
+        }
 }
