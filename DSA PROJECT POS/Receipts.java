@@ -22,6 +22,8 @@ public class Receipts {
         public void displayReceipt() {
           System.out.println("Receipt ID: " + ReceiptID);
           System.out.println("Sale ID: " + SaleID);
+          System.out.println("Receipt Date: " + ReceiptDate);
+          System.out.println("Amount Paid: " + AmountPaid);
         }
   }
   
