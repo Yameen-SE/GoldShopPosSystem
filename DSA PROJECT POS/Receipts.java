@@ -17,9 +17,10 @@ public class Receipts {
             PaymentMethod = paymentMethod;
 
             next = null;
-
         }
 
+        public void displayReceipt() {
+        }
   }
   
 }
