@@ -16,6 +16,8 @@ public class Receipts {
             AmountPaid = amountPaid;
             PaymentMethod = paymentMethod;
 
+            next = null;
+
         }
 
   }
