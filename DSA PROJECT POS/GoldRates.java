@@ -19,5 +19,7 @@ public class GoldRates {
             next = null;
         }
         public void displayGoldRate(){
+            System.out.println("Rate ID: " + RateID);
+            System.out.println("Rate Date: " + RateDate);
         }
 }
