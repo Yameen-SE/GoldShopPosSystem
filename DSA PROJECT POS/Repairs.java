@@ -1,8 +1,13 @@
 public class Repairs {
+   
    static class Node {
+      
       int RepairID;
       int CustomerID;
       int ItemID;
       String RepairDate;
+      String Problem;
+      double RepairCharges;
+      
    }
 }
