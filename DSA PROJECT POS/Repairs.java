@@ -16,7 +16,8 @@ public class Repairs {
       CustomerID = customerID;
       ItemID = itemID;
       RepairDate = repairDate;
-         
+      Problem = problem;
+      RepairCharges = repairCharges;  
         }
 
 }
