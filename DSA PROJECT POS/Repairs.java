@@ -10,5 +10,8 @@ public class Repairs {
       double RepairCharges;
 
       Node next;
+
+      Node(int repairID, int customerID,
+           
    }
 }
