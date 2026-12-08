@@ -14,6 +14,8 @@ public class Repairs {
       Node(int repairID, int customerID, int itemID,String repairDate, String problem,double repairCharges, String status) {
       RepairID = repairID;
       CustomerID = customerID;
+      ItemID = itemID;
+      RepairDate = repairDate;
          
         }
 
