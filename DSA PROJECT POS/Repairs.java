@@ -11,7 +11,7 @@ public class Repairs {
 
       Node next;
 
-      Node(int repairID, int customerID,
+      Node(int repairID, int customerID, int itemID,String repairDate,
            
    }
 }
