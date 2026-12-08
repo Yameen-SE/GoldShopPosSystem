@@ -8,6 +8,7 @@ public class Repairs {
       String RepairDate;
       String Problem;
       double RepairCharges;
-      
+
+      Node next;
    }
 }
