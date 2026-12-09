@@ -25,5 +25,6 @@ public class Repairs {
          
         }
       public void displayRepair() {
+         System.out.println("Repair ID: " + RepairID);
       }
 }
