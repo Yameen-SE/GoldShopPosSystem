@@ -20,6 +20,9 @@ public class Repairs {
          Problem = problem;
          RepairCharges = repairCharges;
          Status = status;
+
+         next = null;
+         
         }
 
 }
