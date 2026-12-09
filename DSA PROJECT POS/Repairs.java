@@ -24,5 +24,6 @@ public class Repairs {
          next = null;
          
         }
-
+      public void displayRepair() {
+      }
 }
