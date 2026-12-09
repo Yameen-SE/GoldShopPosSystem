@@ -19,7 +19,7 @@ public class Repairs {
          RepairDate = repairDate;
          Problem = problem;
          RepairCharges = repairCharges;
-         
+         Status = status;
         }
 
 }
