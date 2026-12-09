@@ -8,16 +8,18 @@ public class Repairs {
       String RepairDate;
       String Problem;
       double RepairCharges;
+      String Status;
 
       Node next;
 
       Node(int repairID, int customerID, int itemID,String repairDate, String problem,double repairCharges, String status) {
-      RepairID = repairID;
-      CustomerID = customerID;
-      ItemID = itemID;
-      RepairDate = repairDate;
-      Problem = problem;
-      RepairCharges = repairCharges;  
+         RepairID = repairID;
+         CustomerID = customerID;
+         ItemID = itemID;
+         RepairDate = repairDate;
+         Problem = problem;
+         RepairCharges = repairCharges;
+         
         }
 
 }
