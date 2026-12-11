@@ -31,4 +31,7 @@ public class Customer {
     public static void addCustomer(Scanner input) {
 
         input.nextLine();
+        String name;
+        while (true) {
+        
 }
