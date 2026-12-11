@@ -27,4 +27,8 @@ public class Customer {
 
     static Node head = null;
     static int customerID = 0;
+    
+    public static void addCustomer(Scanner input) {
+
+        input.nextLine();
 }
