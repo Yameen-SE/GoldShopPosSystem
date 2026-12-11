@@ -26,4 +26,5 @@ public class Customer {
     }
 
     static Node head = null;
+    static int customerID = 0;
 }
