@@ -36,5 +36,8 @@ public class Customer {
 
             System.out.print("Enter Customer Name: ");
             name = input.nextLine();
+
+             if (name.length() >= 3 && name.matches("[a-zA-Z ]+")) {
+                break;
         
 }
