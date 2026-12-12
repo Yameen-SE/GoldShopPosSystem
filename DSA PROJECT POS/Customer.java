@@ -39,5 +39,7 @@ public class Customer {
 
              if (name.length() >= 3 && name.matches("[a-zA-Z ]+")) {
                 break;
-        
+            } else {
+                System.out.println("Invalid Name. Please enter a valid name.");
+            }
 }
