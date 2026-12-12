@@ -33,5 +33,8 @@ public class Customer {
         input.nextLine();
         String name;
         while (true) {
+
+            System.out.print("Enter Customer Name: ");
+            name = input.nextLine();
         
 }
