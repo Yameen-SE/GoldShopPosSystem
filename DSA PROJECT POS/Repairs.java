@@ -28,5 +28,7 @@ public class Repairs {
          System.out.println("Repair ID: " + RepairID);
          System.out.println("Customer ID: " + CustomerID);
          System.out.println("Item ID: " + ItemID);
+         System.out.println("Repair Date: " + RepairDate);
+
       }
 }
