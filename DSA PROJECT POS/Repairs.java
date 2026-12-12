@@ -30,6 +30,7 @@ public class Repairs {
          System.out.println("Item ID: " + ItemID);
          System.out.println("Repair Date: " + RepairDate);
          System.out.println("Problem: " + Problem);
+         System.out.println("Repair Charges: " + RepairCharges);
 
       }
 }
