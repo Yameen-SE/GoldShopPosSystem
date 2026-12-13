@@ -42,4 +42,8 @@ public class Customer {
             } else {
                 System.out.println("Invalid Name. Please enter a valid name.");
             }
+        }
+
+        String phone;
+        while (true) {
 }
