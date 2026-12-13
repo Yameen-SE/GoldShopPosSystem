@@ -22,4 +22,5 @@ public class Category {
     }
 
     static Node head = null;
+    static int categoryID = 0;
 }
