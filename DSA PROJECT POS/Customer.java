@@ -46,4 +46,8 @@ public class Customer {
 
         String phone;
         while (true) {
+            
+            System.out.print("Enter Phone Number: ");
+            phone = input.nextLine();
+            
 }
