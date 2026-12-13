@@ -49,5 +49,8 @@ public class Customer {
             
             System.out.print("Enter Phone Number: ");
             phone = input.nextLine();
-            
+
+            if (phone.matches("[0-9]{11}")) {
+                break; 
+            }
 }
