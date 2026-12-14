@@ -52,5 +52,7 @@ public class Customer {
 
             if (phone.matches("[0-9]{11}")) {
                 break; 
+            } else {
+                System.out.println("Invalid Phone Number. Enter exactly 11 digits.");
             }
 }
