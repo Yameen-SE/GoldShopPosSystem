@@ -28,6 +28,8 @@ public class Category {
          input.nextLine();
 
          String name;
+         while (true) {
+         }
 
     }
 }
