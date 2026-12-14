@@ -59,4 +59,6 @@ public class Customer {
 
         System.out.print("Enter Address: ");
         String address = input.nextLine();
+
+        Node newCustomer = new Node(customerID, name, phone, address);
 }
