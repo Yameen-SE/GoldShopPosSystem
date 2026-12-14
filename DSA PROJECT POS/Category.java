@@ -25,5 +25,6 @@ public class Category {
     static int categoryID = 0;
 
     public static void addCategory(Scanner input) {
+         input.nextLine();
     }
 }
