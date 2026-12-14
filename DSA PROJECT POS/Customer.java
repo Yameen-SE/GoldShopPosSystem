@@ -61,4 +61,8 @@ public class Customer {
         String address = input.nextLine();
 
         Node newCustomer = new Node(customerID, name, phone, address);
+
+        if (head == null) {
+            head = newCustomer;
+        }
 }
