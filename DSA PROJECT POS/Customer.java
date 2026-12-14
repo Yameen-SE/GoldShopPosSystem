@@ -55,4 +55,8 @@ public class Customer {
             } else {
                 System.out.println("Invalid Phone Number. Enter exactly 11 digits.");
             }
+        }
+
+        System.out.print("Enter Address: ");
+        String address = input.nextLine();
 }
