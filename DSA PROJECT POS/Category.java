@@ -23,4 +23,7 @@ public class Category {
 
     static Node head = null;
     static int categoryID = 0;
+
+    public static void addCategory(Scanner input) {
+    }
 }
