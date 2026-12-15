@@ -72,4 +72,12 @@ public class Customer {
             }
             CN.next = newCustomer;
         }
+
+        System.out.println("Customer Added Successfully!");
+        System.out.println("Customer ID: " + customerID);
+
+        customerID++;
+    }
+
+    
 }
