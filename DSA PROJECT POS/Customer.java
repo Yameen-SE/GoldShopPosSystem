@@ -64,5 +64,6 @@ public class Customer {
 
         if (head == null) {
             head = newCustomer;
-        }
+        } else {
+            Node CN = head;
 }
