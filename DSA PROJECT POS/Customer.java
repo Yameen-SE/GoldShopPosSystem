@@ -66,4 +66,10 @@ public class Customer {
             head = newCustomer;
         } else {
             Node CN = head;
+
+            while (CN.next != null) { 
+                CN = CN.next;
+            }
+            CN.next = newCustomer;
+        }
 }
