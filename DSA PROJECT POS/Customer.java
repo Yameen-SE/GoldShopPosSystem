@@ -78,6 +78,13 @@ public class Customer {
 
         customerID++;
     }
-
     
+    public static void displayCustomers() {
+        if (head == null) {
+            System.out.println("No Customers Available.");
+            return;
+        }
+
+
+        
 }
