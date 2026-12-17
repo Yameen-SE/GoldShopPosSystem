@@ -35,6 +35,9 @@ public class Category {
              if (name.length() >= 3 && name.matches("[a-zA-Z ]+")){
                  break;
              }
+             else {
+                System.out.println("Invalid Category Name. Please enter a valid name.");
+            }
          }
 
     }
