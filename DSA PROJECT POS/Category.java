@@ -33,6 +33,7 @@ public class Category {
              name = input.nextLine();
 
              if (name.length() >= 3 && name.matches("[a-zA-Z ]+")){
+                 break;
              }
          }
 
