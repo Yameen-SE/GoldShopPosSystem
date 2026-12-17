@@ -31,6 +31,9 @@ public class Category {
          while (true) {
              System.out.print("Enter Category Name: ");
              name = input.nextLine();
+
+             if (name.length() >= 3 && name.matches("[a-zA-Z ]+")){
+             }
          }
 
     }
