@@ -30,6 +30,7 @@ public class Category {
          String name;
          while (true) {
              System.out.print("Enter Category Name: ");
+             name = input.nextLine();
          }
 
     }
