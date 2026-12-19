@@ -42,6 +42,16 @@ public class Category {
         Node newCategory = new Node(categoryID, name);
         if (head == null) {
         head = newCategory;
+        else {
+
+            Node CN = head;
+
+            while (CN.next != null) {
+                CN = CN.next;
+            }
+
+            CN.next = newCategory;
+        }    
 
         } 
 
