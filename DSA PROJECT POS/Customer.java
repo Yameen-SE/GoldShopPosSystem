@@ -94,7 +94,10 @@ public class Customer {
     }
 
     public static void searchCustomer(int id) {
-        
+        if (head == null) {
+            System.out.println("No Customers Available.");
+            return;
+        }
 
         
 }
