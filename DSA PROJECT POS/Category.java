@@ -40,6 +40,10 @@ public class Category {
             }
          }
         Node newCategory = new Node(categoryID, name);
+        if (head == null) {
+        head = newCategory;
+
+        } 
 
     }
 }
