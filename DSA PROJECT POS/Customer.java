@@ -98,6 +98,6 @@ public class Customer {
             System.out.println("No Customers Available.");
             return;
         }
-
+        Node CN = head;
         
 }
