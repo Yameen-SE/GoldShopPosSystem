@@ -39,6 +39,7 @@ public class Category {
                 System.out.println("Invalid Category Name. Please enter a valid name.");
             }
          }
+        Node newCategory = new Node(categoryID, name);
 
     }
 }
