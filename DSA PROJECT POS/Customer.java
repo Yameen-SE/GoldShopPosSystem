@@ -99,5 +99,7 @@ public class Customer {
             return;
         }
         Node CN = head;
+
+        while (CN != null) {
         
 }
