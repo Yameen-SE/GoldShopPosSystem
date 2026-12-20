@@ -105,5 +105,10 @@ public class Customer {
                 System.out.println("Customer Found!");
                 CN.displayCustomer();
                 return;
-        
+            }
+            CN = CN.next;
+        }
+        System.out.println("Customer Not Found.");
+    }
+    
 }
