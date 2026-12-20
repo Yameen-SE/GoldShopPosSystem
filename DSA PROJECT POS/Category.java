@@ -58,6 +58,11 @@ public class Category {
 
         } 
         public static void displayCategories() {
+             if (head == null) {
+
+            System.out.println("No Categories Available.");
+            return;
+        }
         }
     }
 }
