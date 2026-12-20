@@ -57,6 +57,7 @@ public class Category {
             categoryID++;
 
         } 
-
+        public static void displayCategories() {
+        }
     }
 }
