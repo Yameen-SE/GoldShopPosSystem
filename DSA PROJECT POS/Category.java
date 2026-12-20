@@ -54,6 +54,8 @@ public class Category {
         }    
             System.out.println("Category Added Successfully!");
             System.out.println("Category ID: " + categoryID);
+            categoryID++;
+
         } 
 
     }
