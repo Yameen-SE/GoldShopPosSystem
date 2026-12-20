@@ -110,5 +110,7 @@ public class Customer {
         }
         System.out.println("Customer Not Found.");
     }
-    
+
+    public static void deleteCustomer(int id) {
+        
 }
