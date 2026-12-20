@@ -101,5 +101,9 @@ public class Customer {
         Node CN = head;
 
         while (CN != null) {
+            if (CN.CustomerID == id) {
+                System.out.println("Customer Found!");
+                CN.displayCustomer();
+                return;
         
 }
