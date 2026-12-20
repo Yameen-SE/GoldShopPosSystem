@@ -53,6 +53,7 @@ public class Category {
             CN.next = newCategory;
         }    
             System.out.println("Category Added Successfully!");
+            System.out.println("Category ID: " + categoryID);
         } 
 
     }
