@@ -73,5 +73,7 @@ public class Category {
         }
             
         }
+         public static void searchCategory(int id) {
+         }
     }
 }
