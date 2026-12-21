@@ -63,6 +63,11 @@ public class Category {
             System.out.println("No Categories Available.");
             return;
         }
+             Node CN = head;
+
+        while (CN != null) {
+        }
+            
         }
     }
 }
