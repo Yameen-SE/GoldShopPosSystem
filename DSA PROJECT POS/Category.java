@@ -74,6 +74,11 @@ public class Category {
             
         }
          public static void searchCategory(int id) {
+             if (head == null) {
+
+            System.out.println("No Categories Available.");
+            return;
+        }
          }
     }
 }
