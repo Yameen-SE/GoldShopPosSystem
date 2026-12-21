@@ -112,5 +112,9 @@ public class Customer {
     }
 
     public static void deleteCustomer(int id) {
+        if (head == null) {
+            System.out.println("No Customers Available.");
+            return;
+        }
         
 }
