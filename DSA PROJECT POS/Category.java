@@ -66,6 +66,10 @@ public class Category {
              Node CN = head;
 
         while (CN != null) {
+            System.out.println("----------------------");
+            CN.displayCategory();
+
+            CN = CN.next;
         }
             
         }
