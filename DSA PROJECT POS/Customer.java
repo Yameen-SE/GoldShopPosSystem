@@ -121,4 +121,5 @@ public class Customer {
             System.out.println("Customer Deleted Successfully!");
             return;
         }
+        Node CN = head;
 }
