@@ -116,5 +116,9 @@ public class Customer {
             System.out.println("No Customers Available.");
             return;
         }
-        
+        if (head.CustomerID == id) {
+            head = head.next;
+            System.out.println("Customer Deleted Successfully!");
+            return;
+        }
 }
