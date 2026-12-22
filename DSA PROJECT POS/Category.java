@@ -94,7 +94,8 @@ public class Category {
              System.out.println("Category Not Found.");
         }
 
-    
+    public static void deleteCategory(int id) {
+    }
         }
     }
 }
