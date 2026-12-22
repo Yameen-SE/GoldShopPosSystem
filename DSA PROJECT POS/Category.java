@@ -95,6 +95,11 @@ public class Category {
         }
 
     public static void deleteCategory(int id) {
+        if (head == null) {
+
+            System.out.println("No Categories Available.");
+            return;
+        }
     }
         }
     }
