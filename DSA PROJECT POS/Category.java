@@ -85,6 +85,9 @@ public class Category {
         while (CN != null) {
 
             if (CN.CategoryID == id) {
+                System.out.println("Category Found!");
+                CN.displayCategory();
+                return;
             }
         }
         }
