@@ -89,8 +89,12 @@ public class Category {
                 CN.displayCategory();
                 return;
             }
+            CN = CN.next;
         }
+             System.out.println("Category Not Found.");
         }
+
+    
         }
     }
 }
