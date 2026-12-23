@@ -100,6 +100,13 @@ public class Category {
             System.out.println("No Categories Available.");
             return;
         }
+        if (head.CategoryID == id) {
+
+            head = head.next;
+
+            System.out.println("Category Deleted Successfully!");
+            return;
+        }
     }
         }
     }
