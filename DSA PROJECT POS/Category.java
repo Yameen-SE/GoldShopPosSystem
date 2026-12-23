@@ -112,6 +112,11 @@ public class Category {
         while (CN.next != null && CN.next.CategoryID != id) {
             CN = CN.next;
         }
+         if (CN.next == null) {
+
+            System.out.println("Category Not Found.");
+
+        }
 
     }
         }
