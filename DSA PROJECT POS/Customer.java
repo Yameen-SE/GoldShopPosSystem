@@ -122,4 +122,7 @@ public class Customer {
             return;
         }
         Node CN = head;
+        while (CN.next != null && CN.next.CustomerID != id) {
+            CN = CN.next;
+        }
 }
