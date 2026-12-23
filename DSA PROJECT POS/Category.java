@@ -117,6 +117,12 @@ public class Category {
             System.out.println("Category Not Found.");
 
         }
+        else {
+
+            CN.next = CN.next.next;
+
+            System.out.println("Category Deleted Successfully!");
+        }
 
     }
         }
