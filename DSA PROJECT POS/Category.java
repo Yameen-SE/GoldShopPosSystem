@@ -107,6 +107,12 @@ public class Category {
             System.out.println("Category Deleted Successfully!");
             return;
         }
+         Node CN = head;
+
+        while (CN.next != null && CN.next.CategoryID != id) {
+            CN = CN.next;
+        }
+
     }
         }
     }
