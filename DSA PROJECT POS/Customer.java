@@ -125,4 +125,8 @@ public class Customer {
         while (CN.next != null && CN.next.CustomerID != id) {
             CN = CN.next;
         }
+        if (CN.next == null) {
+            System.out.println("Customer Not Found.");
+        }
+        
 }
