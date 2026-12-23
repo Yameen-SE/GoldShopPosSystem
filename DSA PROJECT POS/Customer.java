@@ -128,5 +128,9 @@ public class Customer {
         if (CN.next == null) {
             System.out.println("Customer Not Found.");
         }
-        
+        else {
+            CN.next = CN.next.next;
+            System.out.println("Customer Deleted Successfully!");
+        }
+    }
 }
