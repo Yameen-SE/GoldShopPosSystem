@@ -1,6 +1,8 @@
+import java.util.Scanner;
+
 public class Customer {
 
-    static class Node {
+    static class Node implements java.io.Serializable {
 
         int CustomerID;
         String CustomerName;
@@ -9,11 +11,13 @@ public class Customer {
 
         Node next;
 
-        Node(int id, String name, String phone, String address) {
-            CustomerID = id;
-            CustomerName = name;
-            Phone = phone;
-            Address = address;
+        Node(int CustomerID, String CustomerName, String Phone, String Address) {
+
+            this.CustomerID = CustomerID;
+            this.CustomerName = CustomerName;
+            this.Phone = Phone;
+            this.Address = Address;
+
             next = null;
         }
 
@@ -27,34 +31,24 @@ public class Customer {
 
     static Node head = null;
     static int customerID = 0;
-    
-    public static void addCustomer(Scanner input) {
 
+    public static int addCustomer(Scanner input) {
         input.nextLine();
-        String name;
-        while (true) {
 
-            System.out.print("Enter Customer Name: ");
-            name = input.nextLine();
+        System.out.print("Enter Customer Name: ");
+        String name = input.nextLine();
 
-             if (name.length() >= 3 && name.matches("[a-zA-Z ]+")) {
-                break;
-            } else {
-                System.out.println("Invalid Name. Please enter a valid name.");
-            }
+        if (name.length() < 3 || !name.matches("[a-zA-Z ]+")) {
+            System.out.println("Invalid Customer Name.");
+            return -1;
         }
 
-        String phone;
-        while (true) {
-            
-            System.out.print("Enter Phone Number: ");
-            phone = input.nextLine();
+        System.out.print("Enter Phone Number: ");
+        String phone = input.nextLine();
 
-            if (phone.matches("[0-9]{11}")) {
-                break; 
-            } else {
-                System.out.println("Invalid Phone Number. Enter exactly 11 digits.");
-            }
+        if (!phone.matches("[0-9]{11}")) {
+            System.out.println("Invalid Phone Number. Enter 11 digits.");
+            return -1;
         }
 
         System.out.print("Enter Address: ");
@@ -65,71 +59,88 @@ public class Customer {
         if (head == null) {
             head = newCustomer;
         } else {
+
             Node CN = head;
 
-            while (CN.next != null) { 
+            while (CN.next != null) {
                 CN = CN.next;
             }
+
             CN.next = newCustomer;
         }
 
         System.out.println("Customer Added Successfully!");
         System.out.println("Customer ID: " + customerID);
 
+        int newCustomerID = customerID;
         customerID++;
+
+        return newCustomerID;
     }
     
     public static void displayCustomers() {
+
         if (head == null) {
             System.out.println("No Customers Available.");
             return;
         }
+
         Node CN = head;
 
         while (CN != null) {
-            System.out.println("----------------------");
+
             CN.displayCustomer();
+            System.out.println("----------------------");
+
             CN = CN.next;
         }
     }
 
     public static void searchCustomer(int id) {
-        if (head == null) {
-            System.out.println("No Customers Available.");
-            return;
-        }
+
         Node CN = head;
 
         while (CN != null) {
+
             if (CN.CustomerID == id) {
                 System.out.println("Customer Found!");
                 CN.displayCustomer();
                 return;
             }
+
             CN = CN.next;
         }
+
         System.out.println("Customer Not Found.");
     }
 
     public static void deleteCustomer(int id) {
+
         if (head == null) {
             System.out.println("No Customers Available.");
             return;
         }
+
         if (head.CustomerID == id) {
+
             head = head.next;
+
             System.out.println("Customer Deleted Successfully!");
             return;
         }
+
         Node CN = head;
+
         while (CN.next != null && CN.next.CustomerID != id) {
             CN = CN.next;
         }
+
         if (CN.next == null) {
             System.out.println("Customer Not Found.");
-        }
-        else {
+        } else {
+
             CN.next = CN.next.next;
+
             System.out.println("Customer Deleted Successfully!");
         }
     }
