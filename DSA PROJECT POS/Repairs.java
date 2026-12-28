@@ -103,3 +103,108 @@ public class Repairs {
         double charges = input.nextDouble();
 
         if (charges < 0) {
+            System.out.println("Invalid Repair Charges.");
+            return;
+        }
+
+        int status = 1;
+
+        Node newRepair = new Node(
+            repairID, customerId, itemId,
+            date, problem, charges, status
+        );
+
+        if (head == null) {
+
+            head = newRepair;
+
+        } else {
+
+            Node CN3 = head;
+
+            while (CN3.next != null) {
+                CN3 = CN3.next;
+            }
+
+            CN3.next = newRepair;
+        }
+
+        System.out.println("Repair Added Successfully!");
+        System.out.println("Repair ID: " + repairID);
+
+        repairID++;
+    }
+
+    public static void displayRepairs() {
+
+        if (head == null) {
+            System.out.println("No Repairs Available.");
+            return;
+        }
+
+        Node CN = head;
+
+        while (CN != null) {
+
+            System.out.println("----------------------");
+            CN.displayRepair();
+
+            CN = CN.next;
+        }
+    }
+
+    public static void displayPendingRepairs() {
+
+        Node CN = head;
+        boolean found = false;
+
+        while (CN != null) {
+
+            if (CN.Status == 1) {
+
+                CN.displayRepair();
+                System.out.println("----------------------");
+
+                found = true;
+            }
+
+            CN = CN.next;
+        }
+
+        if (found == false) {
+            System.out.println("No Pending Repairs.");
+        }
+    }
+
+    public static void updateRepair(Scanner input, int id) {
+
+        Node CN = head;
+
+        while (CN != null) {
+
+            if (CN.RepairID == id) {
+
+                System.out.println("1. Pending");
+                System.out.println("2. Completed");
+                System.out.print("Enter New Status: ");
+
+                int status = input.nextInt();
+
+                if (status != 1 && status != 2) {
+                    System.out.println("Invalid Status.");
+                    return;
+                }
+
+                CN.Status = status;
+
+                System.out.println("Repair Updated Successfully!");
+                return;
+            }
+
+            CN = CN.next;
+        }
+
+        System.out.println("Repair Not Found.");
+    }
+}
+
